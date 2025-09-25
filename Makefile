@@ -1,4 +1,4 @@
-all: main
+fsdffall: main
 
 BrazoRobotico.o: p0.cpp p0.h
 	g++ -c p0.cpp
